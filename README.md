@@ -5,7 +5,9 @@
 <h2 align="center">💻 IT Student | Web Developer | Tech Enthusiast</h2>
 
 🚀 Learning, building, and growing one project at a time.
+
 ![Profile Views](https://github-badge-generator-psi.vercel.app/api/badge/krapsenjoh)
+
 👨‍💻 About Me
 
 I'm Krapsenjoh, an IT student passionate about web development and technology.
